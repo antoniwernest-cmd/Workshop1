@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+ <title id="title">A gap lets water out of the sandcastle</title>
+ <desc id="desc">Before, an unbroken sand wall keeps water inside. After, a clear opening in the front wall lets the water flow out. A pointer labels the opening gap.</desc>
+ <defs>
+  <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#edcf93"/><stop offset="1" stop-color="#c39457"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#a6e4f6"/><stop offset="1" stop-color="#47b2d5"/></linearGradient>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#087ca5"/></marker>
+ </defs>
+ <rect x="8" y="8" width="1184" height="704" rx="28" fill="#fffdf5" stroke="#cfb37e" stroke-width="5"/>
+ <g font-family="Arial, sans-serif" fill="#173d49" text-anchor="middle">
+  <text x="300" y="69" font-size="40" font-weight="700">Before</text><text x="900" y="69" font-size="40" font-weight="700">After</text>
+  <text x="300" y="111" font-size="28">The water is stuck.</text><text x="900" y="111" font-size="28">The water flows out.</text>
+ </g>
+ <path d="M600 145V660" stroke="#dfd2b4" stroke-width="3" stroke-dasharray="10 10"/>
+ <g transform="translate(80 160)">
+  <rect x="0" y="0" width="440" height="450" rx="28" fill="#f7e9ca"/>
+  <rect x="68" y="58" width="304" height="292" rx="20" fill="url(#water)"/>
+  <path d="M95 132Q145 114 195 132T295 132T350 132M95 200Q145 182 195 200T295 200T350 200M95 268Q145 250 195 268T295 268T350 268" fill="none" stroke="#d6f5ff" stroke-width="10"/>
+  <g fill="#ab773d" opacity=".3"><rect x="43" y="39" width="368" height="58" rx="9"/><rect x="42" y="42" width="56" height="348" rx="9"/><rect x="354" y="42" width="56" height="348" rx="9"/><rect x="43" y="335" width="368" height="58" rx="9"/></g>
+  <g fill="url(#sand)" stroke="#a77842" stroke-width="4"><rect x="36" y="24" width="368" height="54" rx="8"/><rect x="36" y="24" width="54" height="348" rx="8"/><rect x="350" y="24" width="54" height="348" rx="8"/><rect x="36" y="318" width="368" height="54" rx="8"/></g>
+  <g fill="#f5dda6" stroke="#a77842" stroke-width="4"><circle cx="63" cy="51" r="40"/><circle cx="377" cy="51" r="40"/><circle cx="63" cy="345" r="40"/><circle cx="377" cy="345" r="40"/></g>
+  <text x="220" y="420" font-family="Arial, sans-serif" text-anchor="middle" fill="#654521" font-size="27">No gap in the wall.</text>
+ </g>
+ <g transform="translate(680 160)">
+  <rect x="0" y="0" width="440" height="450" rx="28" fill="#f7e9ca"/>
+  <path d="M90 78H350V318H266Q260 370 300 420H140Q180 370 174 318H90Z" fill="url(#water)"/>
+  <path d="M110 134Q154 116 198 134T286 134T330 134M110 212Q154 194 198 212T286 212T330 212" fill="none" stroke="#d6f5ff" stroke-width="10"/>
+  <g fill="#ab773d" opacity=".3"><rect x="43" y="39" width="368" height="58" rx="9"/><rect x="42" y="42" width="56" height="348" rx="9"/><rect x="354" y="42" width="56" height="348" rx="9"/><rect x="43" y="335" width="137" height="58" rx="9"/><rect x="276" y="335" width="135" height="58" rx="9"/></g>
+  <g fill="url(#sand)" stroke="#a77842" stroke-width="4"><rect x="36" y="24" width="368" height="54" rx="8"/><rect x="36" y="24" width="54" height="348" rx="8"/><rect x="350" y="24" width="54" height="348" rx="8"/><rect x="36" y="318" width="137" height="54" rx="8"/><rect x="267" y="318" width="137" height="54" rx="8"/></g>
+  <g fill="#f5dda6" stroke="#a77842" stroke-width="4"><circle cx="63" cy="51" r="40"/><circle cx="377" cy="51" r="40"/><circle cx="63" cy="345" r="40"/><circle cx="377" cy="345" r="40"/></g>
+  <path d="M220 225V406" stroke="#087ca5" stroke-width="12" fill="none" marker-end="url(#arrow)"/>
+  <path d="M178 304V288H262V304" fill="none" stroke="#a92e38" stroke-width="5"/>
+  <path d="M304 252L263 284" stroke="#a92e38" stroke-width="4" fill="none"/>
+  <text x="326" y="244" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#a92e38">gap</text>
+ </g>
+ <text x="600" y="681" text-anchor="middle" fill="#173d49" font-family="Arial, sans-serif" font-size="29" font-weight="700">A gap is an opening.</text>
+</svg>

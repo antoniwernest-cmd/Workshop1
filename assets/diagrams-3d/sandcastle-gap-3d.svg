@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1619 1091">
+<rect width="1619" height="1091" fill="#fff9ed"/>
+<image href="gap-3d-people.webp" width="1619" height="971"/>
+<g font-family="Arial,sans-serif" fill="#173d4a" text-anchor="middle">
+<text x="405" y="68" font-size="57" font-weight="700">Before</text>
+<text x="1214" y="68" font-size="57" font-weight="700">After</text>
+<text x="405" y="1018" font-size="43">Water stays in.</text>
+<text x="1214" y="1018" font-size="43">Water runs out.</text>
+<text x="810" y="1076" font-size="44" font-weight="700">A gap lets water out.</text>
+</g></svg>
